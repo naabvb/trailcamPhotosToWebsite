@@ -14,6 +14,7 @@ class BarGraph extends Component<BarGraphProps> {
         j3: this.props.data?.j3.lastLastYear.total,
         j4: this.props.data?.j4.lastLastYear.total,
         j5: this.props.data?.j5.lastLastYear.total,
+        j6: this.props.data?.j6.lastLastYear.total,
       },
       {
         date: this.props.data?.j1.lastYear.year.toString(),
@@ -22,6 +23,7 @@ class BarGraph extends Component<BarGraphProps> {
         j3: this.props.data?.j3.lastYear.total,
         j4: this.props.data?.j4.lastYear.total,
         j5: this.props.data?.j5.lastYear.total,
+        j6: this.props.data?.j6.lastYear.total,
       },
       {
         date: this.props.data?.j1.thisYear.year.toString(),
@@ -30,6 +32,7 @@ class BarGraph extends Component<BarGraphProps> {
         j3: this.props.data?.j3.thisYear.total,
         j4: this.props.data?.j4.thisYear.total,
         j5: this.props.data?.j5.thisYear.total,
+        j6: this.props.data?.j6.thisYear.total,
       },
     ];
     const axisLabelColors = stylesService.usingDarkTheme() ? '#c9c5c5' : '#3c4043';
@@ -62,6 +65,7 @@ class BarGraph extends Component<BarGraphProps> {
                 { value: 'Jätkälä 3', type: 'circle', color: '#0288d1' },
                 { value: 'Jätkälä 4', type: 'circle', color: '#ff8a65' },
                 { value: 'Jätkälä 5', type: 'circle', color: '#9c27b0' },
+                { value: 'Jätkälä 6', type: 'circle', color: '#26a69a' },
               ]}
               wrapperStyle={{ marginLeft: '25px' }}
             />
@@ -79,6 +83,9 @@ class BarGraph extends Component<BarGraphProps> {
             </Bar>
             <Bar radius={[8, 8, 0, 0]} dataKey="j5" fill="#9c27b0">
               <LabelList dataKey="j5" position={'top'} fill={barLabelColors} style={{ fontSize: labelFontSize }} />
+            </Bar>
+            <Bar radius={[8, 8, 0, 0]} dataKey="j6" fill="#26a69a">
+              <LabelList dataKey="j6" position={'top'} fill={barLabelColors} style={{ fontSize: labelFontSize }} />
             </Bar>
           </BarChart>
         </ResponsiveContainer>

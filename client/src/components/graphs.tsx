@@ -31,13 +31,17 @@ class Graphs extends Component<{}, GraphsState> {
     const j2 = this.state.graphsData?.j2;
     const j3 = this.state.graphsData?.j3;
     const j4 = this.state.graphsData?.j4;
+    const j5 = this.state.graphsData?.j5;
+    const j6 = this.state.graphsData?.j6;
     const isLoaded = this.state.loading === LoadingState.Loaded;
-    return isLoaded && j1 && j2 && j3 && j4 ? (
+    return isLoaded && j1 && j2 && j3 && j4 && j5 && j6 ? (
       <div style={wrapperStyles}>
         <LineGraph data={j1} title="Jätkälä 1" />
         <LineGraph data={j2} title="Jätkälä 2" />
         <LineGraph data={j3} title="Jätkälä 3" />
         <LineGraph data={j4} title="Jätkälä 4" />
+        <LineGraph data={j5} title="Jätkälä 5" />
+        <LineGraph data={j6} title="Jätkälä 6" />
         <BarGraph data={this.state.graphsData} />
       </div>
     ) : null;

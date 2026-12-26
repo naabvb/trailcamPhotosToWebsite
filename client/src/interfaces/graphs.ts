@@ -11,6 +11,7 @@ export interface GraphsData {
   j3: CameraGraphs;
   j4: CameraGraphs;
   j5: CameraGraphs;
+  j6: CameraGraphs;
 }
 
 export interface CameraGraphs {

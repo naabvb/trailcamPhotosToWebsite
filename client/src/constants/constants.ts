@@ -13,6 +13,7 @@ export const jatkalaRoutes: Route[] = [
   { name: 'Jätkälä 3', route: '/j3', selected: () => routeService.isSelectedRoute('/j3') },
   { name: 'Jätkälä 4', route: '/j4', selected: () => routeService.isSelectedRoute('/j4') },
   { name: 'Jätkälä 5', route: '/j5', selected: () => routeService.isSelectedRoute('/j5') },
+  { name: 'Jätkälä 6', route: '/j6', selected: () => routeService.isSelectedRoute('/j6') },
 ];
 
 export const vastilaRoutes: Route[] = [
